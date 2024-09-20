@@ -2,7 +2,9 @@
 
 1. **URL 인코딩 문제**
    - `UriComponentsBuilder` 사용하여 `serviceKey` (인코딩 된 인증 키) 설정
+
    - `encode()` 사용하나 사용하지 않아도 이중 인코딩 되어야 URL 제대로 완성되지 않음
+
    - 계속적인 `serviceKey` 에러 발생
 
 <br><br>
@@ -13,6 +15,7 @@
 
 2. **다른 URL 조작 클라이언트 사용**
    - `UriComponentsBuilder` 외 다른 URL 조작 클라이언트 사용 고려 또는 `UriComponentsBuilder`의 인코딩 옵션 변경
+
    - 기본 설정으로 인코딩 문제를 해결하지 못하는 경우, 다른 방법으로 URI 구성 요소의 인코딩을 수동으로 설정할 수 있음.
 
 <br><br>
