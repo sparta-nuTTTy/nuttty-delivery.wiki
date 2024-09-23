@@ -69,8 +69,7 @@ public class JacksonConfig {
 초기에 api 명세서를 작성할 때 카멜 케이스를 사용할지 스네이크 케이스를 사용할지 명확하게 협의하여 전역적으로 설정하는 것이 Dto를 관리하기에 편리할 것 같다는 생각입니다. MSA에서는 프론트 개발자만 api응답을 받는 것이 아니라 서버간의 통신할 때도 사용되는 것을 고려해야하기 때문입니다.
 
 
-reference
----
+# reference
 [참고1](https://velog.io/@gyuha/JsonNaming에-대한-간단한-설명)
 
 [참고2](https://stackoverflow.com/questions/74714449/alternatives-for-propertynamingstrategy-snake-case-or-propertynamingstrategy-sna)
