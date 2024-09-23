@@ -54,4 +54,5 @@
 
 # reference
 [참고 1](https://www.inflearn.com/community/questions/26902/postconstruct%EC%99%80-transactional-%EB%B6%84%EB%A6%AC?srsltid=AfmBOoplfpXL0G6S5XiHp-9oWP1xO18uVydLFJ3hlfkaq8Kx3CiI5Ci6)
+
 [참고 2](https://stackoverflow.com/questions/17346679/transactional-on-postconstruct-method)
