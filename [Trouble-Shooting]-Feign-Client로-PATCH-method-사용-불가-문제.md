@@ -37,7 +37,7 @@ fegin의 기본 HTTP 클라이언트는 `HttpURLConnection`클래스를 사용�
 
 따라서 다른 클라이언트 라이브러리를 이용해 Client빈 설정을 주입해주면 Client는 정상적으로 동작할 것 입니다.
 
----
+
 # 해결 방법
 
 ```java
@@ -75,9 +75,8 @@ Spring Boot 2.x 버전을 사용하고 계신다면, 꼭 Feign의 위 설정을 
 
 
 
----
+
 # reference
----
 [참고1](https://blog.naver.com/gngh0101/222551685734?trackingCode=rss)
 
 [참고2](https://blog.bbubbu.me/invalid-http-method-patch)
